@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Camera Body - Left Half (Darker) -->
+    <path
+        android:fillColor="#424242"
+        android:pathData="M54,24 L34,24 C28.5,24 24,28.5 24,34 L24,74 C24,79.5 28.5,84 34,84 L54,84 Z" />
+
+    <!-- Camera Body - Right Half (Lighter) -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M54,24 L74,24 C79.5,24 84,28.5 84,34 L84,74 C84,79.5 79.5,84 74,84 L54,84 Z" />
+
+    <!-- Lens Housing (Outer Ring) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,34 A20,20 0 1,0 54,74 A20,20 0 1,0 54,34 Z" />
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M54,34 A20,20 0 0,1 54,74 L54,34 Z" />
+
+    <!-- Lens Outer Ring -->
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M54,38 A16,16 0 1,0 54,70 A16,16 0 1,0 54,38 Z" />
+
+    <!-- Lens Middle Ring -->
+    <path
+        android:fillColor="#263238"
+        android:pathData="M54,44 A10,10 0 1,0 54,64 A10,10 0 1,0 54,44 Z" />
+
+    <!-- Lens Inner Glass -->
+    <path
+        android:fillColor="#102027"
+        android:pathData="M54,48 A6,6 0 1,0 54,60 A6,6 0 1,0 54,48 Z" />
+
+    <!-- Lens Reflection -->
+    <path
+        android:fillColor="#4FFFFFFF"
+        android:pathData="M51,51 A3,3 0 1,1 54,54 L51,51 Z" />
+
+    <!-- Flash/Sensor -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M72,32 A3,3 0 1,0 72,38 A3,3 0 1,0 72,32 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M72,34 A1,1 0 1,0 72,36 A1,1 0 1,0 72,34 Z" />
+
+</vector>

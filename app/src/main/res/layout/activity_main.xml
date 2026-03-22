@@ -1,0 +1,41 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Camera Preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"/>
+
+    <!-- Capture Button -->
+    <Button
+        android:id="@+id/captureBtn"
+        android:text="Capture Image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Image Display -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerCrop"/>
+
+    <!-- Grayscale -->
+    <Button
+        android:id="@+id/grayBtn"
+        android:text="Grayscale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Flip -->
+    <Button
+        android:id="@+id/flipBtn"
+        android:text="Flip Image"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
